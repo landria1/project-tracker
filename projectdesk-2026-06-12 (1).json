@@ -1,0 +1,102 @@
+[
+  {
+    "id": "qhd0kwr0",
+    "name": "I-9 LMS Training",
+    "description": "Integration of I-9 training to certify HR reps via WD",
+    "status": "active",
+    "deadline": "2026-07-15",
+    "color": "#1a5fa8",
+    "tasks": [
+      {
+        "id": "pmq4o458",
+        "text": "Build out w/ Abbie from Talent Development",
+        "done": false
+      },
+      {
+        "id": "lxjao8e0",
+        "text": "Final Review wth Kimberlee from Branding",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "tnnwnih6",
+    "name": "Q3 Marketing Campaign",
+    "status": "review",
+    "description": "Launch digital campaign across social channels and email list.",
+    "deadline": "2026-06-19",
+    "color": "#c9920c",
+    "tasks": [
+      {
+        "id": "nvxhi36h",
+        "text": "Copy drafts",
+        "done": true
+      },
+      {
+        "id": "kfi4jqux",
+        "text": "Creative assets",
+        "done": true
+      },
+      {
+        "id": "jlka7pbh",
+        "text": "Stakeholder approval",
+        "done": false
+      },
+      {
+        "id": "ctq019qq",
+        "text": "Schedule & publish",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "e4hqzr5e",
+    "name": "Client Onboarding Docs",
+    "status": "backlog",
+    "description": "Create standardized onboarding materials for new accounts.",
+    "deadline": "2026-07-12",
+    "color": "#8C1D40",
+    "tasks": [
+      {
+        "id": "yio2ezkz",
+        "text": "Audit existing materials",
+        "done": false
+      },
+      {
+        "id": "7f5lmxu9",
+        "text": "Draft template structure",
+        "done": false
+      },
+      {
+        "id": "0c4sl5oi",
+        "text": "Design review",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": "g7us47ow",
+    "name": "Annual Report 2024",
+    "status": "done",
+    "description": "Completed and distributed to all stakeholders.",
+    "deadline": "2026-06-07",
+    "color": "#2e7d52",
+    "tasks": [
+      {
+        "id": "n46172fp",
+        "text": "Financial data compiled",
+        "done": true
+      },
+      {
+        "id": "pmemsxvm",
+        "text": "Design & layout",
+        "done": true
+      },
+      {
+        "id": "eayiotqz",
+        "text": "Print & distribution",
+        "done": true
+      }
+    ]
+  }
+]
